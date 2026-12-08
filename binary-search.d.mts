@@ -4,6 +4,7 @@ export type MemoState = {
     lastNeedle: number;
     lastIndex: number;
 };
+
 export declare let found: boolean;
 /**
  * A binary search implementation that returns the index if a match is found.
